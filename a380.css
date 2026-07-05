@@ -1,0 +1,63 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;}
+.header{width: 100%; height:100vh ;
+   background-image:  url(images/e3.jpg); background-repeat: no-repeat;
+background-position: center; background-attachment: initial;
+ background-size: cover; position: sticky; top: 0; z-index: 1;}
+.header .hero-title{font-family: Bebas Neue; font-size: 16vw;
+display: flex; justify-content: center;}
+.hero-title .airbus{display: flex; align-items: center;}
+.hero-title span:hover{font-size: 15vw;}
+.wordspace{margin-right: 5%;}
+.header .navbar{display: flex; height: 10%; width: 100%;
+   display: flex; align-items: center; justify-content: flex-end;}
+.header .navbar a{text-decoration: none; font-size: 3vw;
+    color: black; font-family: Bebas Neue; margin-right: 1.5vw; margin-top: 2%;}
+.about{background-image: url(images/e4m.jpg); background-repeat: no-repeat;
+background-position: center; background-attachment: initial;
+background-size: cover; position:sticky; top: 0; z-index: 2;
+width: 100%; height: 110vh; display: flex;}
+.about h1{text-align: left; width: fit-content; height: fit-content; font-size: 2vw;font-family: Lexend;}
+.about ul{font-family: Lexend;
+   font-size: 1.5vw; color: rgb(0, 0, 0); padding: 1rem;  list-style: none;}
+.about ul:hover{background-color: rgb(255, 255, 255); color: black; font-size:1.6vw; display: block;}
+ul{width: 70%; height:fit-content; background-color:transparent; border-radius: 1rem; margin-right: 0%; display: block;}
+@media (max-width:600px)
+ {.the{font-size: 35vw; transform: translate(110%,-50%);}
+.airbus{font-size: 35vw; transform: translate(10%,20%);}
+.a380{font-size: 35vw; transform: translate(-80%,90%);}
+.header .navbar a{font-size: 4vw;}
+.about #fact2{font-size: 10vw; transform: translateY(20%);}
+.about ul{font-size: 3vw; transform: translateY(10%);}
+.history #history1{font-size: 3.8vw; width: 40%; transform: translateY(20%);}
+.history #history2{font-size: 3.8vw; width: 40%; transform: translateY(65%);}
+.history #history3{font-size: 4vw; width: 50%; transform: translateY(20%);}
+.emirates #emirates1{font-size: 3.5vw; width: 30%; background-color: black; border-radius: 15px; padding: 2vw; transform: translate(-10%,0%);}
+.emirates #emirates2{font-size: 3.5vw; width: 30%; background-color: black; border-radius: 15px; padding: 2vw;}
+.emirates #emirates3{font-size: 4vw; width: 35%; background-color: black; border-radius: 15px; padding: 2vw; transform: translateY(-30%);}
+.footer h2{font-size: 2vw;}}
+.about{background-position: 85% center;}
+#fact2{font-size: 4vw; text-align: right; font-family: Lexend;}
+.history{background-image: url(images/e13.jpg);  background-repeat: no-repeat;
+background-position: center; background-attachment: initial;background-size: cover; 
+width: 100%; height: 100vh; position: sticky; top: 0; z-index: 3;}
+.history #historytitle{text-align: left; width: fit-content; height: fit-content; font-size: 2vw; font-family: Lexend; position: absolute;}
+.history .history1{font-size: 2vw; width: 25%; font-family: Lexend;}
+.history #history1{position: absolute; right: 5%; top: 2%;}
+.history #history2{position: absolute; left:5%; top: 15%;}
+.history #history3{position: absolute; right: 8%; top: 70%;}
+.history1:hover{background-color: white; border-radius: 20px; padding: 10px;}
+.emirates{background-image: url(images/dubai2.png);  background-repeat: no-repeat;
+background-position: center; background-attachment: initial;background-size: cover; 
+width: 100%; height: 130vh; position: relative; z-index: 4;}
+.emirates #emiratestitle{text-align: left; width: fit-content; height: fit-content; font-size: 2vw; font-family: Lexend; color: white;}
+.emirates .emiratest{font-size: 2vw; width: 25%; font-family: Lexend; color: white;}
+.emirates #emirates1{position: absolute;top: 15%; left: 10%;}
+.emirates #emirates2{position: absolute;top: 10%; right: 7%;}
+.emirates #emirates3{position: absolute;top: 50%; right: 7%;}
+.emirates .emiratest:hover{background-color: black; padding: 1vw; border-radius: 20px;}
+.footer{width: 100%; height: fit-content; background-color: black; position: relative; z-index: 5;}
+.footer h1{color: white; font-family: Bebas Neue; font-size: 19vw; overflow: hidden; text-align: right; margin: 0; padding:0; height: fit-content;} 
+
